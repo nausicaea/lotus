@@ -17,7 +17,7 @@ path = "src/main.rs"
 
 [dependencies]
 tempfile = "=3.27.0"
-anyhow = "=1.0.104"
+anyhow = "=1.0.105"
 assert-json-diff = "=2.0.2"
 axum = "=0.8.9"
 bollard = "=0.21.1"
